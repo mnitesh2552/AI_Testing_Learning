@@ -1,0 +1,12 @@
+# CrewAI + Jira MCP QA pipeline
+crewai>=1.14
+crewai-tools[mcp]>=1.14
+mcp>=1.0
+python-dotenv>=1.0
+litellm>=1.40
+requests>=2.31
+
+# Web UI (Chapter 15)
+starlette>=0.37
+uvicorn[standard]>=0.29
+jinja2>=3.1

@@ -1,0 +1,67 @@
+# Chapter 1: Foundation Model
+
+- **Author:** Nitesh Kumar
+- **Role:** SDET | QA Automation | AI Testing
+
+---
+
+## Overview
+
+This chapter covers the foundational concepts and rules for QA professionals working with AI systems.
+
+---
+
+## Contents
+
+### 📚 Core Concepts (`core_concepts/`)
+
+- [ML vs AI vs Deep Learning](core_concepts/ch_01_ml_ai_deep_learning.md) - Foundational concepts and differences
+- [LLM Comparisons](core_concepts/ch_01_llm_comparisons.md) - Closed-source vs open-source models for QA
+- [Glossary](core_concepts/ch_01_glossary.md) - Quick reference for key terms
+
+### ✅ Rules & Checklists (`rules_checklists/`)
+
+- [Anti-Hallucination Rules](rules_checklists/ch_01_anti_hallucination.md) - Strict verification rules to prevent AI hallucinations
+- [LLM QA Verification Checklist](rules_checklists/ch_01_llm_qa_verification_checklist.md) - Manual + automated validation checklist
+
+### 🛠️ Practical Guides (`practical_guides/`)
+
+- [Local LLM Setup with Ollama](practical_guides/ch_01_local_llm_setup_ollama.md) - Run private LLMs locally for QA
+- [PRD to Test Cases with Ollama](practical_guides/ch_01_prd_to_test_cases_ollama.md) - Generate test cases from PRDs
+- [PRD to Test Cases (Part 2)](practical_guides/ch_01_prd_to_test_cases_ollama_part2.md) - Output examples and extensions
+
+### 📝 Learning & Practice (`learning_practice/`)
+
+- [Exercises](learning_practice/ch_01_exercises.md) - Active learning exercises
+- [Exercises - Solutions](learning_practice/ch_01_exercises_solutions.md) - Answer key for exercises
+- [Case Study: QA with AI](learning_practice/ch_01_case_study_qa_ai.md) - Applied learning with real-world examples
+- [Case Study - Solutions](learning_practice/ch_01_case_study_solutions.md) - Answer key for case study
+
+---
+
+## Directory Structure
+
+```
+chapter_01_foundation_model/
+├── ch_01_foundation_model.md          # This file (main overview)
+│
+├── core_concepts/
+│   ├── ch_01_ml_ai_deep_learning.md
+│   ├── ch_01_llm_comparisons.md
+│   └── ch_01_glossary.md
+│
+├── rules_checklists/
+│   ├── ch_01_anti_hallucination.md
+│   └── ch_01_llm_qa_verification_checklist.md
+│
+├── practical_guides/
+│   ├── ch_01_local_llm_setup_ollama.md
+│   ├── ch_01_prd_to_test_cases_ollama.md
+│   └── ch_01_prd_to_test_cases_ollama_part2.md
+│
+└── learning_practice/
+    ├── ch_01_exercises.md
+    ├── ch_01_exercises_solutions.md
+    ├── ch_01_case_study_qa_ai.md
+    └── ch_01_case_study_solutions.md
+```

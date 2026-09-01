@@ -1,0 +1,2 @@
+# Model Context Protocol (MCP) basics — FastMCP server examples
+fastmcp>=2.0

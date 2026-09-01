@@ -1,0 +1,7 @@
+# CrewAI + Jira MCP QA pipeline
+crewai>=1.14
+crewai-tools[mcp]>=1.14
+mcp>=1.0
+python-dotenv>=1.0
+litellm>=1.40
+requests>=2.31

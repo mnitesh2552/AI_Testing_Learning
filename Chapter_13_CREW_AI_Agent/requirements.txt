@@ -1,0 +1,4 @@
+# CrewAI QA Agent experiments
+crewai>=1.14
+python-dotenv>=1.0
+requests>=2.31
